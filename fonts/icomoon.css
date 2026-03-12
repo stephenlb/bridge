@@ -8,9 +8,9 @@
 	font-weight: normal;
 	font-style: normal;
 }
-[data-icon]:before {
+[data-icon]:before,
+.icon-earth, .icon-database, .icon-history, .icon-users, .icon-tree {
 	font-family: 'icomoon';
-	content: attr(data-icon);
 	speak: none;
 	font-weight: normal;
 	font-variant: normal;
@@ -19,15 +19,8 @@
 	-webkit-font-smoothing: antialiased;
 	-moz-osx-font-smoothing: grayscale;
 }
-.icon-earth, .icon-database, .icon-history, .icon-users, .icon-tree {
-	font-family: 'icomoon';
-	speak: none;
-	font-style: normal;
-	font-weight: normal;
-	font-variant: normal;
-	text-transform: none;
-	line-height: 1;
-	-webkit-font-smoothing: antialiased;
+[data-icon]:before {
+	content: attr(data-icon);
 }
 .icon-earth:before {
 	content: "\e000";
