@@ -17,7 +17,7 @@ body {
     bottom: 240px;
     right: 37.5%;
     width: 25%;
-    height: 0px;
+    height: 0;
     border-radius: 500px;
     box-shadow: 0px 0px 300px 300px rgba( 255, 255, 255, 0.1 );
 }
@@ -85,18 +85,17 @@ body {
     width: 446px;
     height: 440px;
 }
-.pubnub-meter {
-    position: relative;
-    display: inline-block;
-    margin-left: 30px;
-    width: 50px;
-    height: 300px;
-}
+.pubnub-meter,
 .pubnub-meter-reflect {
     position: relative;
     display: inline-block;
     width: 50px;
     height: 300px;
+}
+.pubnub-meter {
+    margin-left: 30px;
+}
+.pubnub-meter-reflect {
     -webkit-box-reflect: below 0px -webkit-gradient(
         linear,
         left top,
@@ -123,8 +122,11 @@ body {
     right: 10px;
     width: 30px;
 }
-.pubnub-meter-bar-back {
+.pubnub-meter-bar-back,
+.pubnub-meter-bar-grid {
     height: 280px;
+}
+.pubnub-meter-bar-back {
     background-color: #33333f;
 }
 .pubnub-meter-bar {
@@ -137,7 +139,6 @@ body {
     transition: height 0.5s ease-in-out;
 }
 .pubnub-meter-bar-grid {
-    height: 280px;
     background-image:
         linear-gradient(  0deg, transparent 60%, rgba(0,0,0,0.7) 40% ),
         linear-gradient( 90deg, transparent 82%, rgba(0,0,0,0.7) 18% );
